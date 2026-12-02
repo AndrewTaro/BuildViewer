@@ -62,6 +62,9 @@
           "optionStyle": "KEY"
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "buildViewer.hideOthers",

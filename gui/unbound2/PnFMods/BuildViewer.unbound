@@ -78,6 +78,24 @@
 		)
 
 
+
+
+
+
+
+		(block
+			(class $FullsizeAbsolute)
+			(bind visible "isExpanded")
+
+
+			(style
+				(backgroundColor = 0x00FFFFFF)
+				(bind hitTest "!isPositionLocked")
+			)
+			(macro TT_DRAGGABLE _fullKey="'ttaro.buildViewer.position'" _isDragEnabled="!isPositionLocked")
+		)
+
+
 		(element BV_ExpandButton
 			_expanded="isExpanded"
 			(style
@@ -102,21 +120,6 @@
 			(style
 				(bind scaleX "scale")
 				(bind scaleY "scale")
-			)
-
-
-
-
-
-			(block
-				(class $FullsizeAbsolute)
-
-
-				(style
-					(backgroundColor = 0x00FFFFFF)
-					(bind hitTest "!isPositionLocked")
-				)
-				(macro TT_DRAGGABLE _fullKey="'ttaro.buildViewer.position'" _isDragEnabled="!isPositionLocked")
 			)
 
 			(block
