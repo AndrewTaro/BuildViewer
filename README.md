@@ -19,3 +19,7 @@ You must install the following for this mod to work:
 2. Unzip the archive and you should get `gui`, `PnFMods`, `ModSchemas`, `ForgeBlueprints` folders, and `PnFModsLoader.py`.
 3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/PnFModsLoader.py`, etc.
 4. Done!
+
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/PnFMods/BuildViewer.unbound` first. The file moved to `gui/unbound2/@ttaro/build_viewer.unbound`, and the old one left in place can break the mod.
+
